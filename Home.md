@@ -19,9 +19,10 @@ The address that can not be converted will generate an invalid address json resp
 - Input:**_"Sample test data"_**<br/>
 Output: **_{"given format":"Invalid"}_**
 
- 
 Foundation of the project is created with Spring boot 2.1.8 with Apache Maven build automation tool. You can execute this project as a Stand-Alone Application. 
 
+Please refer to the [About solution](https://github.com/aravindaw/address-formatter-demo/wiki/About-the-solution) page to get more details about the logical solution of the project.
+ 
 ### Setup the project :
 1. Open up a Terminal.
 2. Navigate to {project}/address-formatter/
