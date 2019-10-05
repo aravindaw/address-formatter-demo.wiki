@@ -1,7 +1,7 @@
 [UI-Test](https://github.com/aravindaw/address-formatter-demo/tree/master/ui-test) sub-project developed to test UI functionalities of Address-formatter tool. This is a selenium based project and it covers several types of test scenarios including a data-driven approach test scenario. 
 
 #### Configure the Webdriver path
-This project requires a Webdriver to run the test cases. The tester can configure the Webdriver absolute path in {projects}/ui-test/src/main/resources/config.properties
+This project requires a Webdriver to run the test cases. The tester can configure the Webdriver absolute path in _{projects}/ui-test/src/main/resources/config.properties_. The default supported browser will be Chrome driver. If you need to run in different Webdriver as an example Firefox or IE you can configure the Webdriver path accordingly in _{projects}/ui-test/src/main/resources/config.properties_ and change the _{demo}/ui-test/src/main/java/com/aravinda/app/testPlan/TestSuite.xml_ and change the value parameter in `<parameter name="browser" value="chrome"/>` tag. You can change it to "chrome", "firefox" or "ie".
 
 ## Test cases
 #### 01. TC_01_AccessAddressFormatterPage
