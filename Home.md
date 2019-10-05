@@ -45,3 +45,6 @@ Please refer to the [Software Requirments](https://github.com/aravindaw/address-
 ### Sub-project
 - [UI-Test](https://github.com/aravindaw/address-formatter-demo/wiki/UI-Test)
 - [UI-Test with SeleniumX](https://github.com/aravindaw/address-formatter-demo/wiki/UI-Test-with-SeleniumX)
+
+### Continuous-integration
+- [Continuous-integration with CirclCI](https://github.com/aravindaw/address-formatter-demo/wiki/Continuous-Integration)
