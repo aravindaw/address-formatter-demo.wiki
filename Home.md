@@ -42,6 +42,6 @@ Please refer to the [Software Requirments](https://github.com/aravindaw/address-
 2. Navigate to {project}/address-formatter/
 3. Run command ```$mvn test```
 
-## Sub-project
-- UI-Test
-- UI-Test with SeleniumX
+### Sub-project
+- [UI-Test](https://github.com/aravindaw/address-formatter-demo/wiki/UI-Test)
+- [UI-Test with SeleniumX](https://github.com/aravindaw/address-formatter-demo/wiki/UI-Test-with-SeleniumX)
