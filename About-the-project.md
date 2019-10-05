@@ -14,6 +14,12 @@ Output: **_{"street": "Auf der Vogelwiese", "housenumber": "23 b"}_**
 - Input:**_"4, rue de la revolution"_**<br/>
 Output: **_{"street": "rue de la revolution", "housenumber": "4"}_**
 
+The address that can not be converted will generate an invalid address json response.
+
+- Input:**_"Sample test data"_**<br/>
+Output: **_{"given format":"Invalid"}_**
+
+ 
 Foundation of the project is created with Spring boot 2.1.8 with Apache Maven build automation tool. You can execute this project as a Stand-Alone Application. 
 
 ### Setup the project :
