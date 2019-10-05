@@ -1,0 +1,3 @@
+Software requirements
+- Java
+- Maven
