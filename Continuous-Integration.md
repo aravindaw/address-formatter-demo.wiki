@@ -1,3 +1,3 @@
-![](https://circleci.com/circleci-logo-stacked-fb.png)
+![](https://user-images.githubusercontent.com/194400/41597205-a57442ea-73c4-11e8-9591-61f5c83c7e66.png)
 
 I used [CirclCI](https://circleci.com/gh/aravindaw/address-formatter-demo/tree/master) for the Continuous-integration of this project. CirclCI supports with docker containers by default and it compatible with GitHub. It is cloud-based free (No charge for the first container) and no need to deploy in a privet cloud environment. It has all kinds of environments including Mac OS, Windows, and Linux also the UI is user-friendly and easy to work with. If you have any experience in docker CirclCI will be familiar at once when you started to work with it.          
