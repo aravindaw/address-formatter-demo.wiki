@@ -29,8 +29,6 @@ Please refer to the [About solution](https://github.com/aravindaw/address-format
 3. Run command ```$mvn spring-boot:run```
 4. Navigate to "Address Formatter" web page [http://localhost:8080](http://localhost:8080 ) in a browser.
 
-Please refer to the [Software Requirments](https://github.com/aravindaw/address-formatter-demo/wiki/Software-Requirements) page for system requirements. 
-
 ### Unit test cases
 [Unit test cases](https://github.com/aravindaw/address-formatter-demo/wiki/Unit-test-cases) will cover three basic tasks.  It will,
 1. verify the logic implemented for this project by comparing the raw address and expected results. 
