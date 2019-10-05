@@ -15,3 +15,24 @@ Output: **_{"street": "Auf der Vogelwiese", "housenumber": "23 b"}_**
 Output: **_{"street": "rue de la revolution", "housenumber": "4"}_**
 
 Foundation of the project is created with Spring boot 2.1.8 with Apache Maven build automation tool. You can execute this project as a Stand-Alone Application. 
+
+### Setup the project :
+1. Open up a Terminal.
+2. Navigate to {project}/address-formatter/
+3. Run command ```$mvn spring-boot:run```
+4. Navigate to "Address Formatter" web page [http://localhost:8080](http://localhost:8080 ) in a browser.
+
+### Unit test cases
+Unit test cases will cover three basic tasks.  It will,
+1. verify the logic implemented for this project by comparing the raw address and expected results. 
+2. verify that the generated result is a valid JSON object.
+3. verify that the project will build without any issues.   
+
+##### Run Unit test cases :
+1. Open up a Terminal.
+2. Navigate to {project}/address-formatter/
+3. Run command ```$mvn test```
+
+## Sub-project
+- UI-Test
+- UI-Test with SeleniumX
