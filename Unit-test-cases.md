@@ -1,13 +1,13 @@
-Unit test cases will cove the following basic test scenarios
-- Verify the logic implemented for this project by comparing the raw address and expected results.
-- Verify the invalid type address are not crashing the system and generate the invalid error message in JSON format
+Unit test cases will cover the following basic test scenarios:
+- Verify that the logic implemented for this project by comparing the raw address and expected results.
+- Verify that the invalid type addresses are not crashing the system and generate the invalid error message in JSON format.
 - Verify that the generated result is a valid JSON object.
 - Verify that the project will build without any issues. 
 
 ## Test cases
 
 #### 1. ApplicationTests
-- Run system main page test to check whether the system running well
+- Run system main page test to check whether the system is running well.
 
 #### 2. AddressTypeTests
 - Winterallee 3
