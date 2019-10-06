@@ -1,10 +1,10 @@
-This simple project will provide the capability of converting any valid address type into a JSON format. Different people can put their addresses in different formats. for example _"Vogeliusweg 25"_ can input as following orders
+This simple project will provide the capability of converting any valid address type into a JSON format. Different people can put their addresses in different formats. for example _"Vogeliusweg 25"_ can input as following orders;
 - Vogeliusweg 25
 - 25 Vogeliusweg
 - Vogeliusweg #25
 - Vogeliusweg, 25
 
-Or there can be different types of addresses.
+Or there can be different types of addresses such as;
 - "Blaufeldweg 123B"
 - "Auf der Vogelwiese 23 b"
 - "4, rue de la revolution"
