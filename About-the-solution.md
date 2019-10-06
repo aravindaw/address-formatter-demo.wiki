@@ -12,4 +12,4 @@ Or there can be different types of addresses.
 The solution will validate all these types of formats and converted them as a JSON string. The address that can not be validated will provide an error message also in JSON format. <br>
 - _{"given format":"Invalid"}_
 
-When trying to implement this kind of advance scenarios there may need to use some complex logic to avoid system exception and identify the string chunks and integer chunks with or without special characters and bonded alphabetic characters with the integer chunk.   
+When trying to implement this kind of advance scenarios it may need to use some complex logic to avoid system exception and identify the string chunks and integer chunks with or without special characters and bonded alphabetic characters with the integer chunk.   
