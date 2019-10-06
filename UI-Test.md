@@ -7,7 +7,7 @@ If you need to run test cases in a different Webdriver as an example Firefox or 
 
 ## Test cases
 #### 01. TC_01_AccessAddressFormatterPage
-This test case will access the Address-Formatter front page and also it is acting as the Precondition for the other test cases
+This test case will access the Address-Formatter front page and also it is acting as the Precondition for the other test cases.
 
 #### 02. TC_02_FormatAnAddress
 Sample test case to test the system functionality.
@@ -16,14 +16,14 @@ Sample test case to test the system functionality.
 Sample test case to test the Reset button functionality.
 
 #### 04. TC_04_InvalidAddressFormat
-In this test case we test invalid address types 
+In this test case we test invalid address types such as; 
 - "Test Address"
 - "Sample invalid address 45 46"
 - "InvalidAddress"
 - "#"
 
 #### 05. TC_05_TestListOfAddresses
-Same as _TC_02_FormatAnAddress_ test case but validate/format list of addresses
+Same as _TC_02_FormatAnAddress_ test case but validate/format list of addresses.
 - "Winterallee 3"
 - "Musterstrasse 45"
 - "Blaufeldweg 123B" 
