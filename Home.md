@@ -14,7 +14,7 @@ Output: **_{"street": "Auf der Vogelwiese", "housenumber": "23 b"}_**
 - Input:**_"4, rue de la revolution"_**<br/>
 Output: **_{"street": "rue de la revolution", "housenumber": "4"}_**
 
-The address that can not be converted will generate an invalid address json response.
+The addresses that can not be converted will generate an invalid address json response.
 
 - Input:**_"Sample test data"_**<br/>
 Output: **_{"given format":"Invalid"}_**
