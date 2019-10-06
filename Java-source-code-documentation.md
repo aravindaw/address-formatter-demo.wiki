@@ -1,4 +1,4 @@
-In Address-formatter project I used JavaDoc library to generate Java source code documentation.
+For Address-formatter project I used JavaDoc library to generate Java source code documentation.
 
 #### Generate the documentation
 - Navigate to the {projects}/address-formatter
