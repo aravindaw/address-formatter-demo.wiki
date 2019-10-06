@@ -1,4 +1,4 @@
-[UI-Test](https://github.com/aravindaw/address-formatter-demo/tree/master/ui-test) sub-project developed to test UI functionalities of Address-formatter tool. This is a selenium based project and it covers several types of test scenarios including a data-driven approach test scenario. 
+[UI-Test](https://github.com/aravindaw/address-formatter-demo/tree/master/ui-test) sub-project was developed to test UI functionalities of Address-formatter tool. This is a selenium based project and it covers several types of test scenarios including a data-driven approach test scenario. 
 
 #### Configure the Webdriver path and Webdriver type
 This project requires a Webdriver to run the test cases. The tester can configure the Webdriver absolute path in `_{projects}/ui-test/src/main/resources/config.properties_`. The default supported browser will be Chrome driver. 
@@ -35,7 +35,7 @@ Same as _TC_02_FormatAnAddress_ test case but validate/format list of addresses
 - "Calle 39 No 1540"
 
 #### 06. TC_06_InvalidAddressFormat_IntOnly
-Same as TC_04_InvalidAddressFormat test case but this will throw an error and the system will creashed. Reported in [issue page](https://github.com/aravindaw/address-formatter-demo/issues) as an [issue](https://github.com/aravindaw/address-formatter-demo/issues/1#issue-502962293). 
+Same as TC_04_InvalidAddressFormat test case, but this will throw an error and the system will crash. Reported in [issue page](https://github.com/aravindaw/address-formatter-demo/issues) as an [issue](https://github.com/aravindaw/address-formatter-demo/issues/1#issue-502962293). 
 
 #### 07. TC_07_TestDataFromXL
 Test case TC_07_TestDataFromXL demonstrates the Data-Driven test approach and the tester can upload test data as xlsx format. Tester can define the absolute file path in {projects}/ui-test/src/main/resources/config.properties file.
